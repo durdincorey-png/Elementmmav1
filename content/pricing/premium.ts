@@ -1,0 +1,45 @@
+export const premiumPricing = {
+  title: 'Premium Membership Pricing',
+  description: 'The ultimate training experience with recovery and personal training',
+  tiers: [
+    {
+      name: 'Premium Pass',
+      price: 139,
+      period: 'week',
+      description: 'Access to all classes, recovery and tailored personal training',
+      features: [
+        'Access to all classes, recovery and tailored personal training',
+        'Over 39 adult classes weekly',
+        'Sauna, ice bath, and Normatec boots access',
+        'Complimentary towels',
+        'Customized training programs',
+        'Private WhatsApp group',
+        'One personal training session per week',
+        'Cancel anytime with 2 weeks notice',
+      ],
+    },
+    {
+      name: 'Premium Pass+',
+      price: 209,
+      period: 'week',
+      description: 'Everything in Premium plus unlimited recovery and extra PT',
+      recommended: true,
+      features: [
+        'All Premium Pass benefits',
+        'Unlimited access to Sauna, Ice Bath, Normatec boots',
+        'Complimentary towels',
+        'Two personal training sessions per week',
+        'Customized training programs',
+        'Private WhatsApp group',
+        'Priority booking',
+        'Cancel anytime with 2 weeks notice',
+      ],
+    },
+  ],
+  additionalInfo: [
+    'No lock-in contracts',
+    'Specialized programming matched to experience level',
+    'Personal training plan to enhance progression',
+    'Book your obligation-free trial before committing',
+  ],
+}

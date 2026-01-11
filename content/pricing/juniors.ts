@@ -1,0 +1,57 @@
+export const juniorsPricing = {
+  title: 'Juniors Pricing',
+  description: 'Flexible membership options for young martial artists',
+  tiers: [
+    {
+      name: '1x Per Week',
+      price: 24,
+      period: 'week',
+      description: 'Access to 1 juniors class each week',
+      features: [
+        'Access to 1 juniors class each week',
+        'Confidence building in safe environment',
+        'Experienced instruction',
+        'Physical fitness focus',
+        'Age-appropriate classes',
+        'No contracts (2-week cancellation notice)',
+        'Year-round classes',
+      ],
+    },
+    {
+      name: '2x Per Week',
+      price: 39,
+      period: 'week',
+      description: 'Access to 2 juniors classes each week',
+      recommended: true,
+      features: [
+        'Access to 2 juniors classes each week',
+        'Confidence building in safe environment',
+        'Experienced instruction',
+        'Physical fitness focus',
+        'Age-appropriate classes',
+        'No contracts (2-week cancellation notice)',
+        'Flexibility in scheduling',
+        'Year-round classes',
+      ],
+    },
+    {
+      name: 'Teens Membership',
+      price: 39,
+      period: 'week',
+      description: 'For ages 13 years and older',
+      features: [
+        'Access to both junior and adult beginner classes',
+        'Bridging program for transition to adult classes',
+        'Experienced instruction',
+        'Physical fitness focus',
+        'No contracts (2-week cancellation notice)',
+        'Year-round availability',
+      ],
+    },
+  ],
+  additionalInfo: [
+    '25% off subsequent memberships for families',
+    'No lock-in contracts - cancel anytime with 2 weeks notice',
+    'Free obligation-free trial available',
+  ],
+}
